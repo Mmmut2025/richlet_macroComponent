@@ -1,0 +1,12 @@
+
+<window id="popWindow" title="new page title" border="normal" mode="modal" apply="international_lang_composers.popupWindowComposer">
+	<vbox>
+	<label value="please select a language"></label>
+	<hbox>
+		<radiogroup>
+		<radio id="hindiBtn" label = "Hindi"/>
+		<radio id="englishBtn" label = "English"/>
+		</radiogroup>
+	</hbox>
+	</vbox>
+</window>

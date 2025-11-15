@@ -1,0 +1,16 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+<zk>
+<!-- <include src="popupButton.zul"></include> -->
+<window id="mainWindow" title="Change laguange at runtime in app" border="normal" height="100%" apply="international_lang_composers.SetLocaleLang">
+	<!-- <hbox pack="center" align="center" width="100%" style="background-color:pink" height="50px">
+			<a id="hindiLang">HINDI</a><space></space>
+			<a id="panjabiLang">PUNJABI</a><space></space>
+			<a id="englishLang">English</a>
+			<button>${labels.logBtn}</button>
+	</hbox> -->
+	<vbox align="center" height="100%" width="100%" style="padding:20px">
+		<label style="font-size:35px">${labels.title}</label>
+		<label style="font-size:20px">${labels.description }</label>
+	</vbox>
+</window>
+</zk>

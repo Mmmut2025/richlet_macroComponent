@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<language-addon>
+	<addon-name>xyz</addon-name>
+	<language-name>xul/html</language-name>
+
+	<component>
+		<component-name>loginscreen</component-name>
+		<component-class>com.macros.LoginScreen</component-class>
+	</component>
+	
+	<component>
+		<component-name>calculatorpage</component-name>
+		<component-class>com.macros.CalculatorPage</component-class>
+	</component>
+</language-addon>

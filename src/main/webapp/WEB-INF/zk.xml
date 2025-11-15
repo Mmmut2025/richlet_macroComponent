@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+	Created by ZK Studio
+-->
+
+<zk>
+	<device-config>
+		<device-type>ajax</device-type>
+		<timeout-uri>/timeout.zul</timeout-uri><!-- An empty URL can cause the browser to reload the same URL -->
+	</device-config>
+	
+	
+	<richlet>
+    	<richlet-name>Test</richlet-name><!-- your preferred name -->
+    	<richlet-class>com.classes.richlet.TestRichlet</richlet-class><!-- your class name, of course -->
+	</richlet>
+	
+	<richlet-mapping>
+    	<richlet-name>Test</richlet-name>
+    	<url-pattern>/test</url-pattern>
+	</richlet-mapping>
+	<richlet-mapping>
+    	<richlet-name>Test</richlet-name>
+    	<url-pattern>/test/main/app</url-pattern>
+	</richlet-mapping>
+	
+	
+	<richlet>
+    	<richlet-name>Test2</richlet-name><!-- your preferred name -->
+    	<richlet-class>com.classes.richlet.SecondRichlet</richlet-class><!-- your class name, of course -->
+	</richlet>
+	
+	<richlet-mapping>
+    	<richlet-name>Test2</richlet-name>
+    	<url-pattern>/second</url-pattern>
+	</richlet-mapping>
+	
+	
+	<richlet>
+    	<richlet-name>Test3</richlet-name><!-- your preferred name -->
+    	<richlet-class>com.classes.richlet.LoginByRichlet</richlet-class><!-- your class name, of course -->
+	</richlet>
+	
+	<richlet-mapping>
+    	<richlet-name>Test3</richlet-name>
+    	<url-pattern>/login</url-pattern>
+	</richlet-mapping>
+	
+	<language-config>
+		<addon-uri>/WEB-INF/lang-addon.xml</addon-uri>
+	</language-config>
+</zk>

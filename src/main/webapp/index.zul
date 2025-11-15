@@ -1,0 +1,9 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+
+
+<!--  <?component name="loginscreen" class="com.macros.LoginScreen"  macroURI="WEB-INF/macrosfile/login.zul"?>-->
+
+
+<window apply="com.macros.LoginComposer">
+	 <loginscreen id="ls" ></loginscreen>
+</window>
